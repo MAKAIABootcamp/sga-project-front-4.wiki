@@ -22,7 +22,7 @@ En los siguientes documentos podrás consultar la documentación y el proceso de
 4. Despliegue: https://sga-makaia.web.app/
 
 
-## Autores:
+## Autores
 1. Jhon Mario Cartagena Varon - https://github.com/mario-cartagena
 2. José Humberto Sanmiguel Márquez - https://github.com/JJpepe12
 3. Luisa Fernanda Urrego Ocampo - https://github.com/LuisaUrrego
