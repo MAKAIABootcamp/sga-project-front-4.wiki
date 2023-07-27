@@ -36,6 +36,11 @@ También puede:
 * Eliminar administradores.
 * Visualizar perfil y editar(actualizar) sus datos.
 
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/72b0e1c3-3c31-4be1-82d1-86625847c464)
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/56e26f40-615c-4ccc-9543-daf8cefa493f)
+
+
 ### 2. ADMINISTRADOR
 * Visualizar, añadir, editar y eliminar un estudiante.
 * Añadir varios estudiantes mediante la carga de un archivo excel.
@@ -43,14 +48,29 @@ También puede:
 * Añadir, editar, visualizar y eliminar un evento.
 * Visualizar perfil y editar(actualizar) sus datos. 
 
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/4a84db20-0a8c-4975-8a49-55b808fcd7a2)
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/45a171d7-920b-4e7f-8c12-7bfd12e67440)
+
+
 ### 3. FORMADOR
 * Añadir y modificar notas.
 * Toma de asistencia.
 * Añadir, editar, visualizar y eliminar eventos. (mismo del administrador)
 * Añadir y modificar recursos educativos.
 * Visualizar perfil y editar(actualizar) sus datos.
+* Búsqueda: el Formador puede buscar a un estudiante por nombre y asignar una calificación o marcar asistencia.
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/ea1fb9b8-a535-41ce-9d59-6c9a175494cc)
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/18378bae-ce0b-4215-a3a8-d2b239894296)
+
 
 ### 4. PARTICIPANTE:
 * Visualizar  cronograma, notas, plan de estudios y recursos educativos.
 * Visualizar perfil y editar(actualizar) sus datos.
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/a999d39b-7c03-42bd-b0bb-3bc7e2935339)
+
+![image](https://github.com/MAKAIABootcamp/sga-project-front-4/assets/125513568/3dbb62c5-1441-4a76-b661-822d62cda9d0)
 
