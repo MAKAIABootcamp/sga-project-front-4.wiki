@@ -20,18 +20,18 @@ La solución que se plantea es tener un lugar centralizado (software) que permit
 
 La solución incluye los siguientes puntos claves:
 
-Módulo de login
-Módulo de recuperar contraseña
-Módulo de estudiantes
-Módulo de cronograma
-Módulo de perfil
-Módulo de asistencia
-Módulo de calificaciones
-Módulo de recursos educativos
-Módulo de visualización de notas
-Módulo de plan de estudios
-Interfaz intuitiva y visual para una mejor experiencia de usuario.
-Implementación de medidas de protección, privacidad de los datos y acceso restringido a la información sensible.
+* Módulo de login
+* Módulo de recuperar contraseña
+* Módulo de estudiantes
+* Módulo de cronograma
+* Módulo de perfil
+* Módulo de asistencia
+* Módulo de calificaciones
+* Módulo de recursos educativos
+* Módulo de visualización de notas
+* Módulo de plan de estudios
+* Interfaz intuitiva y visual para una mejor experiencia de usuario.
+* Implementación de medidas de protección, privacidad de los datos y acceso restringido a la información sensible.
 
 # Documentación
 
@@ -42,4 +42,4 @@ En los siguientes documentos podrás consultar la documentación y el proceso de
 3. Prototipo: [Prototipo Canva](https://www.canva.com/design/DAFm9CM8B3U/b3mTxCHQwomgyj5S4_Vu2w/view?utm_content=DAFm9CM8B3U&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 4. Despliegue: https://sga-makaia.web.app/
 
-Nota: si necesitas una credencial para el despliegue no dudes en contactarnos indicando el rol que quieras probar
+Nota: si necesitas una credencial para el despliegue no dudes en contactarnos indicando el rol que quieres probar
