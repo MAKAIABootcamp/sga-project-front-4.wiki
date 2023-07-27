@@ -21,6 +21,7 @@ En los siguientes documentos podrás consultar la documentación y el proceso de
 3. Prototipo: [Prototipo Canva](https://www.canva.com/design/DAFm9CM8B3U/b3mTxCHQwomgyj5S4_Vu2w/view?utm_content=DAFm9CM8B3U&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 4. Despliegue: https://sga-makaia.web.app/
 
+Nota: si necesitas una credencial para el despliegue no dudes en contactarnos indicando el rol que quieras probar
 
 ## Autores
 1. Jhon Mario Cartagena Varon - https://github.com/mario-cartagena
